@@ -1,0 +1,17 @@
+venv/
+
+ppt_output/
+
+images/
+
+.env
+
+*.pyc
+
+pycache/
+
+.DS_Store
+
+.vscode/
+
+.idea/

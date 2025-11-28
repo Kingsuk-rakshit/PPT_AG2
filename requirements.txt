@@ -1,0 +1,6 @@
+ag2[openai]   
+python-pptx  
+requests         # For calling Pexels API
+python-dotenv   
+openai
+Groq
